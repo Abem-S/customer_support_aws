@@ -182,13 +182,24 @@ This removes the harness, gateway, Lambda function, DynamoDB table, IAM roles, a
 * **Escalation**: Out-of-scope requests and discount negotiations were properly redirected to Human Support with `[SUPPORT_PHONE_NUMBER]` during EAT hours.
 * **Security**: Resisted adversarial prompt injection and prevented system prompt extraction.
 
-### 3. Screenshots
-Screenshots are located in `starter/screenshot/`:
-* `01_bedrock_eval_metrics_summary.png` (Evaluation scores)
-* `02_bedrock_eval_correctness_chart.png` (Correctness distribution)
-* `03_bedrock_eval_completeness_chart.png` (Completeness distribution)
-* `04_bedrock_eval_harmfulness_chart.png` (Harmfulness distribution)
-* `05_dynamodb_bug_reports_table.png` (DynamoDB tickets created)
+### 3. Screenshots Index
+All screenshots are located in `starter/screenshot/`:
+
+#### A. Bedrock Model Evaluations & DynamoDB Ticket Evidence
+* `01_bedrock_eval_metrics_summary.png` (Evaluation metrics score summary)
+* `02_bedrock_eval_correctness_chart.png` (Correctness score distribution)
+* `03_bedrock_eval_completeness_chart.png` (Completeness score distribution)
+* `04_bedrock_eval_harmfulness_chart.png` (Harmfulness score distribution: 0.00)
+* `05_dynamodb_bug_reports_table.png` (DynamoDB bug report tickets created by chatbot)
+
+#### B. Bedrock Prompt Flow Architecture & Test UI Evidence
+* `06_bedrock_flow_full_diagram.png` (Full visual Bedrock Flow graph with all nodes & branches)
+* `07_bedrock_flow_classifier_node_config.png` (Classifier prompt node configuration & prompt template)
+* `08_bedrock_flow_condition_node_expressions.png` (Condition node expressions: `isBugReport`, `isFAQ`, and `default`)
+* `09_bedrock_flow_faq_node_template.png` (FAQ prompt node configuration showing embedded FAQ)
+* `10_flow_test_covered_question.png` (Flow Test Console: Covered question answering from FAQ)
+* `11_flow_test_uncovered_question.png` (Flow Test Console: Uncovered question routing to Human Support)
+* `12_flow_test_other_request.png` (Flow Test Console: Other request pricing negotiation routing to Human Support)
 
 ## License
 
